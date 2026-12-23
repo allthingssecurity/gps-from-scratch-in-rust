@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>GPS from Scratch in Rust: the map</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<style>html, body, #map { height: 100%; margin: 0 }</style>
+<div id="map"></div>
+<script>
+const map = L.map("map");
+L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+  maxZoom: 19,
+  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+}).addTo(map);
+L.control.scale({ imperial: false }).addTo(map);
+fetch("/dots.geojson").then(r => r.json()).then(data => {
+  const layer = L.geoJSON(data, {
+    style: f => ({ color: f.properties.colour, weight: 3 }),
+    pointToLayer: (f, at) => L.circleMarker(at, { radius: 7, color: f.properties.colour, fillOpacity: 0.6 }),
+    onEachFeature: (f, l) => { const b = document.createElement("b"); b.textContent = f.properties.name; l.bindTooltip(b); },
+  }).addTo(map);
+  map.fitBounds(layer.getBounds(), { maxZoom: 18, padding: [40, 40] });
+});
+</script>
+</html>

@@ -1,0 +1,4 @@
+x 1130773.546  y -4831253.686  z 3994200.553
+we differ by 0.0002 metres
+and back: 39.0217281 north, -76.8268327 east, 14.636 up
+wrote dots.geojson

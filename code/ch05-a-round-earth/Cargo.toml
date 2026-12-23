@@ -1,0 +1,5 @@
+[package]
+name = "a-round-earth"
+version = "0.1.0"
+edition = "2021"
+default-run = "a-round-earth"
