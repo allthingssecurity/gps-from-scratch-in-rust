@@ -1,0 +1,6 @@
+223 moments, the first with 8 satellites
+the phone says  37.42254 north, -122.08166 east
+our average is  37.42257 north, -122.08168 east
+one moment is usually 8.8 m from the phone's answer
+our average is 4.1 m from it
+wrote dots.geojson

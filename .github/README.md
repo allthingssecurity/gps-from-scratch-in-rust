@@ -19,15 +19,16 @@ It should print `Hello, Maya. Rust is ready.` If you don't have Rust yet, get it
 ## How it is laid out
 
 - `code/chNN-*`: one folder for each chapter. Each folder works on its own.
-- `data`: the satellite data, from NOAA. `data/README.md` says what each file is.
+- `code/map`: shows a chapter's results on a street map in your browser.
+- `data`: the satellite data, from NOAA, and a phone's log, from Google. `data/README.md` says what each file is.
 - `results`: what each program printed on the author's Mac.
 
-The book is still being written. Each chapter's code arrives when the chapter is done, with a tag (`ch01`, `ch02` and
-so on).
+Each chapter also has a tag (`ch01`, `ch02` and so on).
 
 ## Please note
 
 This is learning code. Never use it to navigate where a mistake could hurt someone.
 
-The code is under the MIT licence. The data comes from the NOAA CORS Network; NOAA does not endorse this book. Street
+The code is under the MIT licence. The station's data comes from the NOAA CORS
+Network, and the phone's log from Google under the Apache License 2.0. Neither endorses this book. Street
 maps are © OpenStreetMap contributors.
