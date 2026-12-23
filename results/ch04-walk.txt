@@ -1,0 +1,8 @@
+round    0:  850.0 east,  300.0 north, clock    0.0
+round    1:  802.5 east,  387.7 north, clock  115.6
+round    2:  772.7 east,  472.4 north, clock  175.3
+round    5:  725.4 east,  648.6 north, clock  220.9
+round   10:  680.0 east,  754.1 north, clock  204.4
+round   20:  634.6 east,  799.1 north, clock  181.4
+round   50:  613.0 east,  815.3 north, clock  170.5
+round  100:  612.0 east,  816.0 north, clock  170.0

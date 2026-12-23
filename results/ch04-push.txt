@@ -1,0 +1,6 @@
+round    0:  850.0 east,  300.0 north
+round    1:  763.9 east,  493.6 north
+round    2:  727.0 east,  631.9 north
+round    5:  655.5 east,  779.4 north
+round   10:  618.0 east,  811.6 north
+round   20:  612.1 east,  815.9 north
