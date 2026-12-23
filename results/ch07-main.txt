@@ -1,0 +1,11 @@
+491 timetables
+satellite  1: over   21 north,  -51 east, 20132 km up. We say 21136 km, it heard 21080
+satellite  2: over   41 north,  -39 east, 20202 km up. We say 21235 km, it heard 21161
+satellite  7: over   12 north,  -79 east, 20107 km up. We say 21015 km, it heard 21072
+satellite  8: over   50 north,  -14 east, 20116 km up. We say 22446 km, it heard 22340
+satellite 14: over   52 north, -119 east, 20321 km up. We say 21559 km, it heard 21320
+satellite 17: over   14 north, -117 east, 20113 km up. We say 22271 km, it heard 22321
+satellite 20: over   39 north, -165 east, 20226 km up. We say 24713 km, it heard 24605
+satellite 22: over   44 north, -143 east, 20307 km up. We say 22930 km, it heard 22882
+satellite 30: over   34 north, -101 east, 20203 km up. We say 20701 km, it heard 20565
+wrote dots.geojson

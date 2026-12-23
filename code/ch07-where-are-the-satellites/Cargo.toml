@@ -1,0 +1,5 @@
+[package]
+name = "where-are-the-satellites"
+version = "0.1.0"
+edition = "2021"
+default-run = "where-are-the-satellites"
