@@ -1,0 +1,5 @@
+9 satellites, 2657 rounds
+41.0660 north, -77.1412 east, 290 km up
+clock: 134 km
+we are wrong by 372 km
+wrote dots.geojson
