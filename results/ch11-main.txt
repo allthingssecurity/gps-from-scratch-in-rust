@@ -1,0 +1,22 @@
+satellite  1: bearing 121, height 53
+satellite  2: bearing  74, height 53
+satellite  7: bearing 185, height 55
+satellite  8: bearing  54, height 33
+satellite 14: bearing 309, height 49
+satellite 17: bearing 246, height 36
+satellite 20: bearing 301, height 10
+satellite 22: bearing 298, height 30
+satellite 30: bearing 262, height 64
+all of them: moves 3.8 m
+only [7, 8, 14, 20]: moves 7.5 m
+only [14, 17, 20, 30]: moves 60.7 m
+one bad distance: wrong by 385 m, leftover 52.3 m
+without  1: leftover  55.7 m
+without  2: leftover  55.5 m
+without  7: leftover  58.0 m
+without  8: leftover  58.3 m
+without 14: leftover   0.4 m
+without 17: leftover  59.3 m
+without 20: leftover  57.8 m
+without 22: leftover  51.2 m
+without 30: leftover  41.7 m
