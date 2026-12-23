@@ -1,0 +1,6 @@
+as in chapter 8    first  372194.2 m, whole day  132106.9 m
+satellite clocks   first      36.4 m, whole day      37.8 m
+the turning Earth  first      26.0 m, whole day      24.0 m
+small clock parts  first      14.4 m, whole day      18.1 m
+the last answer: clock -14550 m, 1427 rounds
+wrote dots.geojson
