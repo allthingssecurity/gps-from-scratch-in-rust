@@ -1,0 +1,5 @@
+low ones left out   13.4 m, on the map  1.5 m
+the lower air        3.8 m, on the map  1.4 m
+the upper air        1.7 m, on the map  1.1 m
+the last answer: clock -14576 m, 1791 rounds
+wrote dots.geojson
