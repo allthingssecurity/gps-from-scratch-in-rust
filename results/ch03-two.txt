@@ -1,0 +1,2 @@
+fits: 612 east, -816 north
+fits: 612 east, 816 north
