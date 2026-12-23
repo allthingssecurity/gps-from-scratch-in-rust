@@ -1,0 +1,39 @@
+ask: The sound says 620 metres. Our guess is 500 metres from the horn. How many metres is the miss?
+hint: The miss is the measured distance less the guessed one.
+accept: 120
+answer: 620 − 500 = 120 metres. The guess is too close.
+
+ask: The miss for the bell is −30 metres. Which way does the bell want us to step?
+  (a) away from it
+  (b) towards it
+  (c) to one side
+hint: The measured distance is smaller than the guessed one. Are we too close or too far away?
+accept: b
+answer: (b) Towards it. We guessed a spot that is 30 metres too far away.
+
+ask: Our guess is 500 metres from the horn, and 300 of them are to the east. The miss is 100 metres. How many metres do we step to the east?
+hint: The step is 100 / 500, one fifth of the way that we have come.
+accept: 60
+answer: 100 × 300 / 500 = 60 metres.
+
+ask: Three senders ask for three different steps. What do we do?
+  (a) take the longest one
+  (b) take the first one
+  (c) take the average of all three
+hint: None of them is completely right, and none is completely wrong.
+accept: c
+answer: (c) We take the average, and then we ask again from the new spot.
+
+ask: Now the clock is unknown too. The measured distance is 900 metres. The guess is 700 metres away, and our guess for the clock is 100 metres. How many metres does this sender want to add to the clock?
+hint: First find the miss: 900 − (700 + 100).
+hint: The clock gets half of the miss.
+accept: 50
+answer: The miss is 900 − 800 = 100 metres. Half of it goes to the clock, and that is 50 metres.
+
+ask: Which first guess does not work?
+  (a) one that is exactly on top of a sender
+  (b) one in the middle of the lake
+  (c) one that is six kilometres away
+hint: Which guess would make us divide by zero?
+accept: a
+answer: (a) On top of a sender the distance is zero. We can't divide by it, and there is no direction away from the sender.

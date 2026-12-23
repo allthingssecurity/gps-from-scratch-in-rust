@@ -1,0 +1,39 @@
+ask: Tuesday began 172,800 seconds after Sunday midnight. How many seconds after Sunday midnight is it at noon on Tuesday?
+hint: Noon is 12 hours later.
+hint: 12 × 60 × 60 = 43,200.
+accept: 216000
+answer: 172,800 + 43,200 = 216,000 seconds.
+
+ask: The station writes down one moment every 30 seconds. How many moments does it write in one hour?
+hint: How many are there in one minute?
+accept: 120
+answer: 2 in each minute and 60 minutes make 120.
+
+ask: Why don't engineers call the measured distance a real distance?
+  (a) it is rounded to whole kilometres
+  (b) it has clock errors in it
+  (c) it is measured in miles
+hint: Whose clocks were used to measure it?
+accept: b
+answer: (b) It has clock errors in it. They call it a pseudorange, a false distance.
+
+ask: What is `&line[6..9]`?
+  (a) three letters of the line, numbers 6, 7 and 8
+  (b) four letters of the line, numbers 6 to 9
+  (c) the lines 6 to 9 of the file
+hint: It stops before the second number.
+accept: a
+answer: (a) Three letters: numbers 6, 7 and 8, if we count from zero.
+
+ask: What does `lines.next()` give us when the file has come to its end?
+  (a) an empty text
+  (b) the first line again
+  (c) None
+hint: Rust has a careful way to say that there is nothing.
+accept: c
+answer: (c) None. As long as there is a line, it gives Some(line).
+
+ask: At one moment, 14 satellites were heard. On how many lines are their names?
+hint: Only twelve names fit on one line.
+accept: 2
+answer: On 2 lines, twelve names on the first and two on the second.

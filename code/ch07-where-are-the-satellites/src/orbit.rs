@@ -96,7 +96,8 @@ pub fn place(table: &Timetable, time: f64) -> Place {
     let round = ((1.0 - e * e).sqrt() * swing.sin()).atan2(swing.cos() - e) + table.low;
     let (s, c) = (2.0 * round).sin_cos();
     let along = round + table.along.0 * c + table.along.1 * s;
-    let out = table.root * table.root * (1.0 - e * swing.cos()) + table.out.0 * c + table.out.1 * s;
+    let out = table.root * table.root * (1.0 - e * swing.cos())
+        + table.out.0 * c + table.out.1 * s;
     let (right, up) = (out * along.cos(), out * along.sin());
 
     // lean the sheet over, and turn it to where the Earth is now

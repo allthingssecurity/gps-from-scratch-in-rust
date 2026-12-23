@@ -20,6 +20,7 @@ It should print `Hello, Maya. Rust is ready.` If you don't have Rust yet, get it
 
 - `code/chNN-*`: one folder for each chapter. Each folder works on its own.
 - `code/map`: shows a chapter's results on a street map in your browser.
+- `code/quiz`: six short questions for each chapter, with hints. `cd code/quiz`, then `cargo run -q -- ch01`.
 - `data`: the satellite data, from NOAA, and a phone's log, from Google. `data/README.md` says what each file is.
 - `results`: what each program printed on the author's Mac.
 

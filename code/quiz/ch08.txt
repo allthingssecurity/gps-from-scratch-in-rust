@@ -1,0 +1,41 @@
+ask: How many unknowns are there when we look for a real position?
+hint: Three for the place, and what else?
+accept: 4
+answer: 4: x, y, z and the clock error.
+
+ask: We need the satellite's place. At which moment?
+  (a) when the signal left the satellite
+  (b) when the signal arrived
+  (c) at midnight
+hint: The signal set out from one spot. Where was that?
+accept: a
+answer: (a) When the signal left. By the time that it arrives, the satellite has moved on.
+
+ask: We give the walk only three signals. What does it give back?
+  (a) the best place that it can find
+  (b) None
+  (c) the middle of the Earth
+hint: Look at the first lines of the function. What is there before the walk begins?
+accept: b
+answer: (b) None. Four unknowns need four signals, so the function gives up at once.
+
+ask: A signal travels for 0.08 seconds, and the satellite goes 3.9 kilometres in a second. How many metres does the satellite move in that time?
+hint: 3.9 kilometres are 3,900 metres.
+accept: 312 9
+answer: 3,900 × 0.08 = 312 metres.
+
+ask: How do we know that the station's own clock isn't the only one that is wrong?
+  (a) the gaps are all different
+  (b) the gaps are too small
+  (c) the gaps are all below zero
+hint: One wrong clock adds the same mistake to every distance.
+accept: a
+answer: (a) The gaps are all different. One clock would make them all the same.
+
+ask: The walk in the lake chapter had a line for east and a line for north. What is new in the walk for the real Earth?
+  (a) a line for the speed of the satellite
+  (b) a line for the time of the day
+  (c) a line for the third direction, z
+hint: On a flat map we didn't care how high up we were.
+accept: c
+answer: (c) There is one more line, for z. The rest is the same as by the lake.

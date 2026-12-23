@@ -1,0 +1,15 @@
+Type your answer. Or type h for a hint, s to see the answer, q to stop.
+
+Question 1: You see lightning, and the thunder comes 4 seconds later. How many metres away was it?
+> h
+Hint: Sound goes 340 metres every second.
+> 1360
+Yes. 340 × 4 = 1,360 metres.
+
+Question 2: What does a satellite's signal carry that the ferry's horn doesn't?
+  (a) the time when it was sent
+  (b) the place of your phone
+  (c) the distance to your phone
+> q
+
+1 of 6 questions done, 1 right at the first try.

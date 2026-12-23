@@ -1,0 +1,44 @@
+ask: The lower air delays a signal from straight above by 2.4 metres. The sine of another satellite's height is 0.6. How many metres is its delay?
+hint: Divide by the sine.
+accept: 4
+answer: 2.4 / 0.6 = 4 metres.
+
+ask: Into which part of our answer does the air's error mostly go?
+  (a) the height
+  (b) east and west
+  (c) north and south
+hint: On the map the answers were already good.
+accept: a
+answer: (a) The height. Low satellites are delayed more, and a place that is too high fits that better.
+
+ask: When does the upper air delay the signals the most?
+  (a) at midnight
+  (b) at sunrise
+  (c) in the early afternoon
+hint: The Sun needs some hours to do its work.
+accept: c
+answer: (c) In the early afternoon, after hours of sunshine.
+
+ask: Why do we leave out the satellites that stand very low?
+  (a) they move too fast
+  (b) our simple rule for the air goes wrong there
+  (c) they send no timetable
+hint: How long is their way through the air?
+accept: b
+answer: (b) Close to the horizon the simple rule goes wrong, and houses and trees get in the way too.
+
+ask: Why do we walk twice for each moment?
+  (a) to see where the satellites stand, we first need a rough place
+  (b) to check that the computer made no mistake
+  (c) one walk is for the night and one is for the day
+hint: The air rules need the satellite's height above our horizon.
+accept: a
+answer: (a) The rough place tells us where the satellites stand. Then we can repair the distances and walk again.
+
+ask: Why is the height the weakest part of the answer?
+  (a) the satellites are too far away
+  (b) there is never a satellite below us
+  (c) maps don't show the height
+hint: By the lake, the senders were all around Maya.
+accept: b
+answer: (b) A satellite below us would pull against the error. The Earth is in the way, so there never is one.

@@ -1,0 +1,41 @@
+ask: Why doesn't a satellite fall to the ground?
+  (a) the Earth doesn't pull at it up there
+  (b) an engine holds it up
+  (c) it moves sideways so fast that the Earth curves away below it
+hint: It does fall, all the time.
+accept: c
+answer: (c) It falls, but it also moves sideways. The round Earth curves away by just as much.
+
+ask: On a stretched orbit, when is the satellite fastest?
+  (a) when it is closest to the Earth
+  (b) when it is furthest from the Earth
+  (c) its speed never changes
+hint: In Figure 7.1 the dots are the same time apart. Where are the gaps the widest?
+accept: a
+answer: (a) When it is closest. Kepler found this out by looking at the planet Mars.
+
+ask: A satellite goes 3.9 kilometres in a second. How many kilometres does it go in 10 seconds?
+hint: Multiply the two numbers.
+accept: 39 1
+answer: 3.9 × 10 = 39 kilometres.
+
+ask: We find out how far round the orbit the satellite is. What comes next?
+  (a) turn the sheet, and then draw the dot
+  (b) draw the dot on a flat sheet, lean the sheet, and turn it
+  (c) lean the sheet, turn it, and then draw the dot
+hint: Look at Figure 7.2.
+accept: b
+answer: (b) First the dot on the flat sheet, then the lean, then the turn.
+
+ask: The Earth spins by about 15 degrees every hour. How many degrees is that in 4 hours?
+hint: Multiply.
+accept: 60
+answer: 15 × 4 = 60 degrees. That is why we have to turn the sheet to the right moment.
+
+ask: Our distances and the station's differ by up to 239 kilometres. What is to blame?
+  (a) our sum is wrong
+  (b) the air
+  (c) the clocks
+hint: How far does light go in a thousandth of a second?
+accept: c
+answer: (c) The clocks. An error of a thousandth of a second is already 300 kilometres.

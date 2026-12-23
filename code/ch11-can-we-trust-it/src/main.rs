@@ -68,6 +68,7 @@ fn main() {
         let mut others = all.clone();
         others.retain(|other| other.satellite != signal.satellite);
         let answer = walk(&others, rough.place).expect("no answer");
-        println!("without {:2}: leftover {:5.1} m", signal.satellite, leftover(&others, &answer));
+        let rest = leftover(&others, &answer);
+        println!("without {:2}: leftover {:5.1} m", signal.satellite, rest);
     }
 }

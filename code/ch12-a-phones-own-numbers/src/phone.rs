@@ -40,7 +40,8 @@ pub fn read(text: &str) -> Vec<Moment> {
             last = ticks;
         }
         let travelled = (arrived - left) as f64 - number(parts[6]); // billionths of a second
-        let heard = Heard { satellite: whole(parts[11]) as u32, distance: travelled / 1e9 * LIGHT };
+        let distance = travelled / 1e9 * LIGHT;
+        let heard = Heard { satellite: whole(parts[11]) as u32, distance };
         moments.last_mut().expect("no moment").heard.push(heard);
     }
     moments

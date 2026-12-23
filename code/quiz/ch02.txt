@@ -1,0 +1,36 @@
+ask: The path is 5 seconds long for sound. The horn takes 1.2 seconds to reach Maya. How many seconds does the bell take?
+hint: The two times always add up to 5.
+accept: 3.8 0.001
+answer: 5 − 1.2 = 3.8 seconds.
+
+ask: On the same path, Maya's watch shows 4 seconds for the horn and 5 for the bell. By how many seconds is her watch fast?
+hint: Add the two readings. How much more than 5 is that?
+hint: Each reading has half of the extra in it.
+accept: 2
+answer: 4 + 5 = 9, which is 4 too many. Half of that is 2 seconds.
+
+ask: Those were 4 seconds for the horn and 5 for the bell. How many metres is Maya from the horn?
+hint: First take the watch's mistake, 2 seconds, away from the horn's reading.
+accept: 680
+answer: The sound took 4 − 2 = 2 seconds, and 2 × 340 = 680 metres.
+
+ask: Two horns stand on the same side of Maya. Why can't she find both her place and her clock error?
+  (a) the second horn is too quiet
+  (b) a step and a clock error change both readings in the same way
+  (c) the sounds arrive in the wrong order
+hint: She takes one step away from both horns. What happens to the two readings?
+accept: b
+answer: (b) A step away makes both readings longer, and so does a fast watch. She can't tell one from the other.
+
+ask: A boat is on the sea. Two numbers give its place, and its clock is poor. How many senders must it hear?
+hint: Count the unknowns, and don't forget the clock.
+accept: 3
+answer: Two for the place and one for the clock make 3.
+
+ask: Why do we turn the clock error into metres?
+  (a) then everything in the sum is a distance
+  (b) metres are more exact than seconds
+  (c) Rust can't work with seconds
+hint: What are the other numbers in the sum?
+accept: a
+answer: (a) Then everything in the sum is a distance, and we can add and subtract without changing units.

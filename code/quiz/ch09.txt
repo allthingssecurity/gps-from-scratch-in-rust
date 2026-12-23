@@ -1,0 +1,38 @@
+ask: A satellite's clock is 0.0001 seconds fast. Light goes 299,792 kilometres in a second. By about how many kilometres is the distance wrong?
+hint: 0.0001 is one part in ten thousand.
+accept: 29.98 0.1
+answer: 0.0001 × 299,792 = 29.98, so about 30 kilometres.
+
+ask: A satellite's clock is fast. What does that do to the measured distance?
+  (a) it is too long
+  (b) it is too short
+  (c) it stays right
+hint: The signal carries a sending time that is too late. Does the trip look longer or shorter?
+accept: b
+answer: (b) It is too short. The trip looks shorter than it was, so we have to add the difference.
+
+ask: Why does nobody set the satellites' clocks right all the time?
+  (a) we only need to know how wrong they are
+  (b) the clocks are never wrong
+  (c) nobody can send anything to a satellite
+hint: Think of Ben's measuring tape.
+accept: a
+answer: (a) A clock may be wrong if we know by how much. Setting it again and again would only disturb it.
+
+ask: After the first repair, about 14 kilometres are left over for every satellite. What is that?
+  (a) the air
+  (b) the turning of the Earth
+  (c) the station's own clock
+hint: It is the same for all of them.
+accept: c
+answer: (c) The station's own clock. It puts the same error into every distance, and the walk finds it.
+
+ask: The ground in Maryland moves 360 metres every second. A signal is on its way for 0.08 seconds. How many metres does the station move in that time?
+hint: 360 × 8 = 2,880. Then divide by 100.
+accept: 28.8 0.3
+answer: 360 × 0.08 = 28.8 metres.
+
+ask: Five answers are wrong by 3, 9, 4, 20 and 5 metres. What is the median?
+hint: Sort them first.
+accept: 5
+answer: Sorted they are 3, 4, 5, 9 and 20, and the one in the middle is 5.

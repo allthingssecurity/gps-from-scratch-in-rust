@@ -49,7 +49,8 @@ pub fn walk(signals: &[Signal], first_guess: Place) -> Option<Answer> {
 pub fn leftover(signals: &[Signal], answer: &Answer) -> f64 {
     let mut total = 0.0;
     for signal in signals {
-        total += (signal.distance - distance(signal.from, answer.place) - answer.clock).abs();
+        let miss = signal.distance - distance(signal.from, answer.place) - answer.clock;
+        total += miss.abs();
     }
     total / signals.len() as f64
 }

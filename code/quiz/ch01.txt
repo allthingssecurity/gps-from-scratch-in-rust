@@ -1,0 +1,38 @@
+ask: You see lightning, and the thunder comes 4 seconds later. How many metres away was it?
+hint: Sound goes 340 metres every second.
+accept: 1360
+answer: 340 × 4 = 1,360 metres.
+
+ask: What does a satellite's signal carry that the ferry's horn doesn't?
+  (a) the time when it was sent
+  (b) the place of your phone
+  (c) the distance to your phone
+hint: Maya has to know that the horn sounds at eight. What would she need if she didn't know that?
+accept: a
+answer: (a) The time when it was sent. The receiver compares it with its own clock.
+
+ask: How does a satellite know that your phone is listening?
+  (a) the phone sends an answer
+  (b) it doesn't know
+  (c) it counts the phones below it
+hint: Does the ferry's captain know that Maya is on the path?
+accept: b
+answer: (b) It doesn't know. The satellite talks and the phone only listens.
+
+ask: A signal needs 0.075 seconds to reach us. Take 300,000 kilometres each second. How many kilometres away is the satellite?
+hint: 0.075 is 75 thousandths, and one thousandth of 300,000 is 300.
+accept: 22500
+answer: 300,000 × 0.075 = 22,500 kilometres.
+
+ask: Maya's watch is 2 seconds fast. By how many metres is her distance to the ferry too long?
+hint: How far does sound go in the time that the watch got wrong?
+accept: 680
+answer: 340 × 2 = 680 metres. It doesn't matter how far away the ferry is.
+
+ask: You know your distance from one horn, and nothing else. Where are you?
+  (a) at one spot
+  (b) at one of two spots
+  (c) somewhere on a ring
+hint: The sound tells you how far. Does it tell you which way?
+accept: c
+answer: (c) Somewhere on a ring around the horn. One distance has no direction in it.

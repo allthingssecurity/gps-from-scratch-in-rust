@@ -1,0 +1,41 @@
+ask: Which four satellites give the steadiest answer?
+  (a) four in the west
+  (b) four that stand well apart
+  (c) four that are close together
+hint: Think of the legs of a table.
+accept: b
+answer: (b) Four that stand well apart. Each one holds the answer from its own side.
+
+ask: A signal bounces off a wall before it reaches the phone. What does that do to its distance?
+  (a) it becomes too long
+  (b) it becomes too short
+  (c) nothing
+hint: Compare the way by the wall with the straight way.
+accept: a
+answer: (a) It becomes too long, because the signal has gone a longer way.
+
+ask: How many satellites do we need at least, to see that one distance is bad?
+hint: With four, the walk can always find a place that fits all of them.
+accept: 5
+answer: 5. With only four, the leftover is zero even if one distance is bad.
+
+ask: And how many do we need at least, to see which one it is?
+hint: We leave one out, and the others must still be able to show that something is wrong.
+accept: 6
+answer: 6. When one is left out, five are still there to check each other.
+
+ask: The leftover is 52 metres. We leave out one satellite, and it falls to 0.4 metres. What does that tell us?
+  (a) that satellite was the best one
+  (b) all the others are bad
+  (c) that satellite had the bad distance
+hint: Without it, everything fits together.
+accept: c
+answer: (c) That satellite had the bad distance. The others fit together well without it.
+
+ask: The pale circle around the blue dot is large. What is the phone telling you?
+  (a) it hears very many satellites
+  (b) you are moving fast
+  (c) it isn't sure where you are
+hint: The phone makes a guess about its own error.
+accept: c
+answer: (c) It isn't sure where you are, so don't trust the dot too much.

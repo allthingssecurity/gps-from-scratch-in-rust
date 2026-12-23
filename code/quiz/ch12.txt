@@ -1,0 +1,41 @@
+ask: A signal arrived 70,000,000 billionths of a second after it left. How many seconds is that?
+hint: A billion has nine zeros, so move the point nine places to the left.
+accept: 0.07 0.0001
+answer: 70,000,000 / 1,000,000,000 = 0.07 seconds.
+
+ask: Why do we use `i64` for the phone's times?
+  (a) it keeps every digit of a very long number
+  (b) it is faster to type
+  (c) it can hold decimal places
+hint: How many digits does `f64` remember?
+accept: a
+answer: (a) It keeps every digit. An `f64` remembers only about the first 16.
+
+ask: What does `% WEEK` do with a time?
+  (a) it turns it into a percentage
+  (b) it throws away the whole weeks and keeps the rest
+  (c) it adds one week
+hint: `%` gives what is left over after a division.
+accept: b
+answer: (b) It keeps what is left over after the whole weeks. The satellites count from the start of the week too.
+
+ask: The phone is unsure of a signal by 10 billionths of a second. Light goes about 0.3 metres in one billionth. How many metres is the phone unsure by?
+hint: Multiply.
+accept: 3
+answer: 10 × 0.3 = 3 metres.
+
+ask: When does an average not help?
+  (a) when the errors go this way and that way
+  (b) when there are many moments
+  (c) when the error is always the same
+hint: What is the average of 5, 5 and 5?
+accept: c
+answer: (c) When the error is always the same. Then the average has the same error in it.
+
+ask: Our average for the phone was 4.1 metres off. Off from what?
+  (a) from the true place, measured by surveyors
+  (b) from the phone's own answer
+  (c) from the station in Maryland
+hint: Did anybody measure where the phone lay?
+accept: b
+answer: (b) From the phone's own answer. Nobody measured the true place, so we can't say which is closer.

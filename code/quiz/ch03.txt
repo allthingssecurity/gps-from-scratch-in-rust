@@ -1,0 +1,40 @@
+ask: A spot is 600 metres east and 800 metres north of the boathouse. How many metres is it in a straight line?
+hint: 600 × 600 = 360,000 and 800 × 800 = 640,000.
+hint: Which number gives 1,000,000 when you multiply it by itself?
+accept: 1000
+answer: The squares add up to 1,000,000, and its square root is 1,000 metres.
+
+ask: One spot is 200 east and 100 north. Another is 500 east and 500 north. How many metres are they apart?
+hint: First find how far apart they are to the east, and then to the north.
+hint: The two sides are 300 and 400.
+accept: 500
+answer: The sides are 300 and 400 metres, so the straight line is 500 metres.
+
+ask: Two rings on a flat map cross. At how many spots do they usually do that?
+hint: Think of the envelope. One spot was on the grass.
+accept: 2
+answer: At 2 spots. For Maya, one was on the grass and the other was in the lake.
+
+ask: What does the third ring do for us?
+  (a) it tells us which of the two spots is right
+  (b) it makes the other rings smaller
+  (c) it tells us how high up we are
+hint: How far was the ferry from each of the two spots?
+accept: a
+answer: (a) It tells us which spot is right. The other one doesn't fit the third distance.
+
+ask: What does `mut` say about a name in Rust?
+  (a) it holds text
+  (b) it can be used only once
+  (c) its value may change
+hint: `best` was `mut`, and `HORN` was not.
+accept: c
+answer: (c) Its value may change. Without `mut`, a name made with `let` keeps its value for good.
+
+ask: Why do we look for the spot that fits best, and not for one that fits perfectly?
+  (a) because Rust can't compare numbers
+  (b) because real rings don't all meet in one point
+  (c) because it needs fewer spots
+hint: Real measurements are always a little off.
+accept: b
+answer: (b) Real rings only come close to each other, so perhaps no spot fits perfectly.

@@ -1,0 +1,41 @@
+ask: A place is at 34 degrees south and 151 degrees east. How do we write it in our programs?
+  (a) latitude −34, longitude 151
+  (b) latitude 34, longitude −151
+  (c) latitude 151, longitude −34
+hint: Which two directions get a minus sign?
+accept: a
+answer: (a) South gets the minus sign, and east doesn't. North and south are the latitude.
+
+ask: You stand at the North Pole. Which of the three distances is not zero?
+  (a) x
+  (b) y
+  (c) z
+hint: Which line goes from the middle of the Earth to the pole?
+accept: c
+answer: (c) z. It goes straight up to the North Pole, and there is no "out" part there.
+
+ask: Take the Earth as a perfect ball with a radius of 6,371 kilometres. The sine of 30 degrees is 0.5. How many kilometres is z for a place at 30 degrees north?
+hint: The sine gives the "up" part of the line.
+accept: 3185.5 1
+answer: 6,371 × 0.5 = 3185.5 kilometres.
+
+ask: Which number comes first in a GeoJSON file?
+  (a) the latitude
+  (b) the longitude
+  (c) the height
+hint: It is not the order that people usually say.
+accept: b
+answer: (b) The longitude. If a dot is in the wrong part of the world, look at the order first.
+
+ask: From the middle of the Earth it is 6,378 kilometres to the equator and 6,357 to a pole. How many kilometres is the difference?
+hint: Take one from the other.
+accept: 21
+answer: 6,378 − 6,357 = 21 kilometres. That is small for an orange, and huge for GPS.
+
+ask: Why do we change latitude and longitude into x, y and z?
+  (a) because the rule of Pythagoras works with them
+  (b) because they are easier to find on a map
+  (c) because they are shorter to write
+hint: Our walk needs straight distances.
+accept: a
+answer: (a) With x, y and z we can measure a straight line. We can't do that with degrees.

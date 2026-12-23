@@ -2,7 +2,8 @@ use std::fs;
 
 fn ring(east: f64, north: f64, distance: f64, colour: &str) -> String {
     let down = 1500.0 - north;
-    format!("<circle cx='{east}' cy='{down}' r='{distance}' fill='none' stroke='{colour}' stroke-width='6'/>\n")
+    let line = format!("fill='none' stroke='{colour}' stroke-width='6'");
+    format!("<circle cx='{east}' cy='{down}' r='{distance}' {line}/>\n")
 }
 
 fn dot(east: f64, north: f64, colour: &str) -> String {
