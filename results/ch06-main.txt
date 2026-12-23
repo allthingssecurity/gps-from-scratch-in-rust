@@ -1,0 +1,12 @@
+2880 moments
+the first, 172800 seconds after Sunday midnight:
+  satellite  1:  21080 km
+  satellite  2:  21161 km
+  satellite  7:  21072 km
+  satellite  8:  22340 km
+  satellite 14:  21320 km
+  satellite 17:  22321 km
+  satellite 20:  24605 km
+  satellite 22:  22882 km
+  satellite 30:  20565 km
+never fewer than 7 satellites, never more than 14

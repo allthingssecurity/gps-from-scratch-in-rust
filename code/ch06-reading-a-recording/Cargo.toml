@@ -1,0 +1,5 @@
+[package]
+name = "reading-a-recording"
+version = "0.1.0"
+edition = "2021"
+default-run = "reading-a-recording"
