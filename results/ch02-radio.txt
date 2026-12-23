@@ -1,0 +1,3 @@
+first distance, as measured: 76147 km
+the phone's real place:      1199 km
+the phone's clock is fast by 0.250 seconds
