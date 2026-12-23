@@ -1,0 +1,2 @@
+ferry:     1020 metres
+satellite: 20985 kilometres

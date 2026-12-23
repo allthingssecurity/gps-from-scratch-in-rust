@@ -1,0 +1,9 @@
+error: expected `;`, found `println`
+ --> src/main.rs:2:22
+  |
+2 |     let name = "Maya"
+  |                      ^ help: add `;` here
+3 |     println!("Hello, {name}. Rust is ready.");
+  |     ------- unexpected token
+
+error: could not compile `before-you-start` (bin "before-you-start") due to 1 previous error
